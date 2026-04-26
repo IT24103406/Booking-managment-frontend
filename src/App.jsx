@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://https://booking-managment-backend.onrender.com//api';
+const API_URL = import.meta.env.VITE_API_URL || 'https://booking-managment-backend.onrender.com/api';
 
 const initialForm = {
   title: '',
